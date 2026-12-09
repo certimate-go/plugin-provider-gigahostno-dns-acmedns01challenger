@@ -1,0 +1,9 @@
+{
+  "plugin.gigahostno-dns.name": "Gigahost.no",
+  "plugin.gigahostno-dns.description": "ACME DNS-01 via Gigahost.no.",
+  "plugin.gigahostno-dns.access.username": "Username (optional if GIGAHOSTNO_API_KEY is defined)",
+  "plugin.gigahostno-dns.access.password": "Password (optional if GIGAHOSTNO_API_KEY is defined)",
+  "plugin.gigahostno-dns.access.apiKey": "API key (optionnal of GIGAHOSTNO_USERNAME and GIGAHOSTNO_PASSWORD are defined)",
+  "plugin.gigahostno-dns.config.secret": "TOTP secret (Only usable with username/password)",
+  "plugin.gigahostno-dns.config.httpTimeout": "API request timeout in seconds"
+}

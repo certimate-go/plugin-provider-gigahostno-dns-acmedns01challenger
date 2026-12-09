@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "gigahostno-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.gigahostno-dns.access.username",
+        "required": true
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.gigahostno-dns.access.password",
+        "secret": true,
+        "required": true
+      },
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.gigahostno-dns.access.apiKey",
+        "secret": true
+      }
+    ]
+  }
+}

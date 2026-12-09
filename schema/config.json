@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "gigahostno-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "secret",
+        "valueType": "secret",
+        "labelKey": "plugin.gigahostno-dns.config.secret",
+        "secret": true
+      },
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.gigahostno-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

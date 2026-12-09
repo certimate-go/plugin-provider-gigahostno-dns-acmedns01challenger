@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "gigahostno-dns",
+  "access_provider_type": "gigahostno-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "gigahostno-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.gigahostno-dns.name",
+  "description": "ACME DNS-01 via Gigahost.no."
+}

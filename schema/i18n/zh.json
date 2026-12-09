@@ -1,0 +1,9 @@
+{
+  "plugin.gigahostno-dns.name": "Gigahost.no",
+  "plugin.gigahostno-dns.description": "通过 Gigahost.no 完成 ACME DNS-01 验证。",
+  "plugin.gigahostno-dns.access.username": "用户名",
+  "plugin.gigahostno-dns.access.password": "密码",
+  "plugin.gigahostno-dns.access.apiKey": "API 密钥",
+  "plugin.gigahostno-dns.config.secret": "密钥",
+  "plugin.gigahostno-dns.config.httpTimeout": "HTTP 超时"
+}
